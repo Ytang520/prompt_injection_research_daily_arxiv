@@ -1,4 +1,4 @@
-## Updated on 2026.12.03
+## Updated on 2026.12.04
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -15,13 +15,17 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-03**|**HypOC: Hypothetical Output Conditioned Prompting for Ranking-Based Classification**|Benoît Ronval et.al.|[2612.05954](http://arxiv.org/abs/2612.05954)|null|
+|**2026-12-03**|**Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies**|Mukesh Mani Tripathi et.al.|[2612.04847](http://arxiv.org/abs/2612.04847)|null|
+|**2026-12-02**|**Separating Injection Presence from Executor Compromise in Residual-Stream Probes of Multi-Agent LLM Pipelines**|Mariame Diabate et.al.|[2612.04649](http://arxiv.org/abs/2612.04649)|null|
+|**2026-12-02**|**Re-Grading Prompt-Injection Benchmarks by Replay: Check Defects, Grader Choice, and the Decisions Built on Them**|Jie Pan et.al.|[2612.04580](http://arxiv.org/abs/2612.04580)|null|
 |**2026-12-02**|**Multi-Signal Internal-State Online Quality Monitoring for LLM Serving**|Yibo Zhao et.al.|[2612.03021](http://arxiv.org/abs/2612.03021)|null|
 |**2026-12-01**|**AETHON: Deterministic Pre-Inference Defense for LLM Prompt Injection**|Leonardo Bruscagini de Lima et.al.|[2612.02318](http://arxiv.org/abs/2612.02318)|null|
 |**2026-12-01**|**Refusal Steering Creates Capable and Dangerous Agents**|Vincent Siu et.al.|[2612.01145](http://arxiv.org/abs/2612.01145)|null|
 |**2026-12-01**|**A Persuaded Agent Cannot Persuade the Checker: Verified Differential Privacy Configuration by LLM Agents under Malicious Requesters**|Wenjun Yang et.al.|[2612.00864](http://arxiv.org/abs/2612.00864)|null|
 |**2026-11-30**|**What Do Evaluations of LLM Defenses Report? An Audit of Papers on Jailbreak and Prompt Injection Defenses**|Abrar Alotaibi et.al.|[2612.00254](http://arxiv.org/abs/2612.00254)|null|
 |**2026-11-29**|**Provenance Laundering in AI-to-AI Information Circulation**|Kazumasa Omote et.al.|[2612.00061](http://arxiv.org/abs/2612.00061)|null|
-|**2026-12-01**|**Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer**|Engin Deniz Alpman et.al.|[2611.41870](http://arxiv.org/abs/2611.41870)|**[link](https://github.com/RuneLabAI/linear-probe-transfer)**|
+|**2026-12-01**|**Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer**|Engin Deniz Alpman et.al.|[2611.41870](http://arxiv.org/abs/2611.41870)|null|
 |**2026-11-30**|**Controlled Autonomy for Agentic AI: A Layer-by-Layer Evaluation of Policy Enforcement, Cryptographic Identity and Isolation**|Hisham Ali et.al.|[2611.41714](http://arxiv.org/abs/2611.41714)|null|
 |**2026-11-29**|**Explicit authorization scope improves LLM-based permission checking in coding agents**|Shimeng Yang et.al.|[2611.39420](http://arxiv.org/abs/2611.39420)|null|
 |**2026-11-28**|**Aligning Tool Descriptions and Implementations to Detect Prompt Injections in LLM Agents**|Johnny Song et.al.|[2611.39112](http://arxiv.org/abs/2611.39112)|null|
@@ -903,7 +907,7 @@
 |**2022-10-10**|**Knowledge Prompts: Injecting World Knowledge into Language Models through Soft Prompts**|Cicero Nogueira dos Santos et.al.|[2210.04726](http://arxiv.org/abs/2210.04726)|null|
 |**2022-07-15**|**Prompt Injection: Parameterization of Fixed Inputs**|Eunbi Choi et.al.|[2206.11349](http://arxiv.org/abs/2206.11349)|null|
 
-<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
 
 ## MultiModal Prompt Injection
 
@@ -913,6 +917,7 @@
 |**2026-11-19**|**SEOYUN: Refusal-Inducing Exam Documents for AI-Glasses Pipelines**|Dohyeon Kwon et.al.|[2611.26033](http://arxiv.org/abs/2611.26033)|null|
 |**2026-11-18**|**What Survives the Shift from Text to Pixels? Conditional Protection against Prompt Injection in Image-Rendered Documents**|Haoyang Liu et.al.|[2611.24231](http://arxiv.org/abs/2611.24231)|null|
 |**2026-11-12**|**Scale-Induced Semantic Shift in Visual Prompt Injection Against VLMs and Web Agents**|Yiheng Zhao et.al.|[2611.16744](http://arxiv.org/abs/2611.16744)|null|
+|**2026-12-03**|**ErosionBench: Probing Alignment Decay in Enterprise Multi-Agent Systems**|Riya Bharathwaj et.al.|[2611.11266](http://arxiv.org/abs/2611.11266)|null|
 |**2026-11-07**|**CompositionEvidence: Controlling Geometric Evidence for Cinematic Composition Reasoning with Frozen Vision-Language Models**|Yichen He et.al.|[2611.10559](http://arxiv.org/abs/2611.10559)|null|
 |**2026-10-21**|**MPIDetector: Detecting Multi-modal Prompt Injection via LLM-based Reasoning**|Yiheng Li et.al.|[2610.30202](http://arxiv.org/abs/2610.30202)|null|
 |**2026-10-16**|**MobileInject: Evaluating Reasoning-to-Action Security of MLLM-Based Mobile Agents under Cross-Modal Consistency Injection**|Songping Wang et.al.|[2610.23307](http://arxiv.org/abs/2610.23307)|null|
@@ -1007,5 +1012,5 @@
 |**2024-07-12**|**A Survey of Attacks on Large Vision-Language Models: Resources, Advances, and Future Trends**|Daizong Liu et.al.|[2407.07403](http://arxiv.org/abs/2407.07403)|null|
 |**2024-08-24**|**Safeguarding Vision-Language Models Against Patched Visual Prompt Injectors**|Jiachen Sun et.al.|[2405.10529](http://arxiv.org/abs/2405.10529)|null|
 
-<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
 
