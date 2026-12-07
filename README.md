@@ -1,4 +1,4 @@
-## Updated on 2026.12.06
+## Updated on 2026.12.07
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -15,6 +15,8 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-04**|**Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality**|Amartya Hatua et.al.|[2612.07921](http://arxiv.org/abs/2612.07921)|null|
+|**2026-12-04**|**SoK: Security Benchmarking for Autonomous AI Agents**|Antony Samuel et.al.|[2612.06948](http://arxiv.org/abs/2612.06948)|null|
 |**2026-12-03**|**HypOC: Hypothetical Output Conditioned Prompting for Ranking-Based Classification**|Benoît Ronval et.al.|[2612.05954](http://arxiv.org/abs/2612.05954)|null|
 |**2026-12-03**|**Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies**|Mukesh Mani Tripathi et.al.|[2612.04847](http://arxiv.org/abs/2612.04847)|null|
 |**2026-12-02**|**Separating Injection Presence from Executor Compromise in Residual-Stream Probes of Multi-Agent LLM Pipelines**|Mariame Diabate et.al.|[2612.04649](http://arxiv.org/abs/2612.04649)|null|
@@ -907,7 +909,7 @@
 |**2022-10-10**|**Knowledge Prompts: Injecting World Knowledge into Language Models through Soft Prompts**|Cicero Nogueira dos Santos et.al.|[2210.04726](http://arxiv.org/abs/2210.04726)|null|
 |**2022-07-15**|**Prompt Injection: Parameterization of Fixed Inputs**|Eunbi Choi et.al.|[2206.11349](http://arxiv.org/abs/2206.11349)|null|
 
-<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
 
 ## MultiModal Prompt Injection
 
@@ -1012,5 +1014,5 @@
 |**2024-07-12**|**A Survey of Attacks on Large Vision-Language Models: Resources, Advances, and Future Trends**|Daizong Liu et.al.|[2407.07403](http://arxiv.org/abs/2407.07403)|null|
 |**2024-08-24**|**Safeguarding Vision-Language Models Against Patched Visual Prompt Injectors**|Jiachen Sun et.al.|[2405.10529](http://arxiv.org/abs/2405.10529)|null|
 
-<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
 
