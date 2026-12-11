@@ -1,4 +1,4 @@
-## Updated on 2026.12.10
+## Updated on 2026.12.11
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -15,11 +15,14 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-10**|**SnapClaw: Enforcing Stepwise Least Privilege via Permission-Flow Control for Tool-Using LLM Agents**|Yifei Wang et.al.|[2612.16134](http://arxiv.org/abs/2612.16134)|null|
+|**2026-12-09**|**Authorizing Agent Tool Calls on Clean Model State**|Xu Zheng et.al.|[2612.15274](http://arxiv.org/abs/2612.15274)|**[link](https://github.com/AslanDing/Escrow)**|
+|**2026-12-09**|**BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection**|Xinlong Xu et.al.|[2612.14246](http://arxiv.org/abs/2612.14246)|null|
 |**2026-12-08**|**LatentShield: Composable Latent Multi-Agent Systems with Decision-Boundary Monitoring**|Baicheng Chen et.al.|[2612.12681](http://arxiv.org/abs/2612.12681)|**[link](https://github.com/BaichengDanny/latentshield)**|
 |**2026-12-08**|**Nullspan: Single-Pass Grounded Extraction, Calibrated Abstention, and Tree-Isolated 8K Typed Decisions with Zero Output Tokens**|Hemanth HM et.al.|[2612.12539](http://arxiv.org/abs/2612.12539)|null|
 |**2026-12-08**|**SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents**|Qiang Yu et.al.|[2612.12436](http://arxiv.org/abs/2612.12436)|null|
 |**2026-12-08**|**Layered Role Authorization for LLM-Enabled Smart-Home Assistants: Execution-Time Enforcement Against Prompt Injection**|Shazid Bin Zaman et.al.|[2612.12274](http://arxiv.org/abs/2612.12274)|null|
-|**2026-12-07**|**Keeping Safety Monitors When the Model Changes**|Antonio-Gabriel Chacón Menke et.al.|[2612.11554](http://arxiv.org/abs/2612.11554)|**[link](https://github.com/Cashcoin123/Cashcoin123)**|
+|**2026-12-07**|**Keeping Safety Monitors When the Model Changes**|Antonio-Gabriel Chacón Menke et.al.|[2612.11554](http://arxiv.org/abs/2612.11554)|null|
 |**2026-12-07**|**Careful with your Decisions: Attacking LLMs with Shared-backbone Decision Models**|Yusuf Hussein et.al.|[2612.11370](http://arxiv.org/abs/2612.11370)|null|
 |**2026-12-07**|**NXDirection: Bringing the NX-bit to the Residual Stream**|Tamás Vörös et.al.|[2612.11013](http://arxiv.org/abs/2612.11013)|null|
 |**2026-12-08**|**Eggshell: Benchmarking Automated Attacks on AI Agents with Threat Snapshots**|Mateo Rojas-Carulla et.al.|[2612.09713](http://arxiv.org/abs/2612.09713)|null|
@@ -920,7 +923,7 @@
 |**2022-10-10**|**Knowledge Prompts: Injecting World Knowledge into Language Models through Soft Prompts**|Cicero Nogueira dos Santos et.al.|[2210.04726](http://arxiv.org/abs/2210.04726)|null|
 |**2022-07-15**|**Prompt Injection: Parameterization of Fixed Inputs**|Eunbi Choi et.al.|[2206.11349](http://arxiv.org/abs/2206.11349)|null|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## MultiModal Prompt Injection
 
@@ -1026,5 +1029,5 @@
 |**2024-07-12**|**A Survey of Attacks on Large Vision-Language Models: Resources, Advances, and Future Trends**|Daizong Liu et.al.|[2407.07403](http://arxiv.org/abs/2407.07403)|null|
 |**2024-08-24**|**Safeguarding Vision-Language Models Against Patched Visual Prompt Injectors**|Jiachen Sun et.al.|[2405.10529](http://arxiv.org/abs/2405.10529)|null|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
