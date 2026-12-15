@@ -15,8 +15,15 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-14**|**Be Careful What LLM Agents Automate in HPC Scientific Workflows**|Qinrun Dai et.al.|[2612.21307](http://arxiv.org/abs/2612.21307)|null|
+|**2026-12-12**|**AI Agent Governance with Formal Verification**|Jie-Jing Shao et.al.|[2612.19882](http://arxiv.org/abs/2612.19882)|**[link](https://github.com/EaCognitive/agentgate)**|
+|**2026-12-11**|**Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study**|Boyang Yi et.al.|[2612.19294](http://arxiv.org/abs/2612.19294)|null|
+|**2026-12-11**|**AttnShield: Detecting Prompt-Injection Attacks on Private LLM Inference**|Songze Li et.al.|[2612.19208](http://arxiv.org/abs/2612.19208)|null|
+|**2026-12-11**|**Argox: A Framework for Securing Large Language Models from Model Inversion Attacks**|Mansi Krishnakant Modi et.al.|[2612.18849](http://arxiv.org/abs/2612.18849)|null|
+|**2026-12-11**|**RefCompiler: Compiling Declarative Specifications over Opaque Data References for Tool-Augmented LLM Agents**|Xiangcheng Zhan et.al.|[2612.18054](http://arxiv.org/abs/2612.18054)|null|
+|**2026-12-11**|**TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection**|Ruofan Liu et.al.|[2612.17952](http://arxiv.org/abs/2612.17952)|null|
 |**2026-12-10**|**SnapClaw: Enforcing Stepwise Least Privilege via Permission-Flow Control for Tool-Using LLM Agents**|Yifei Wang et.al.|[2612.16134](http://arxiv.org/abs/2612.16134)|null|
-|**2026-12-09**|**Authorizing Agent Tool Calls on Clean Model State**|Xu Zheng et.al.|[2612.15274](http://arxiv.org/abs/2612.15274)|**[link](https://github.com/AslanDing/Escrow)**|
+|**2026-12-09**|**Authorizing Agent Tool Calls on Clean Model State**|Xu Zheng et.al.|[2612.15274](http://arxiv.org/abs/2612.15274)|null|
 |**2026-12-09**|**BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection**|Xinlong Xu et.al.|[2612.14246](http://arxiv.org/abs/2612.14246)|null|
 |**2026-12-08**|**LatentShield: Composable Latent Multi-Agent Systems with Decision-Boundary Monitoring**|Baicheng Chen et.al.|[2612.12681](http://arxiv.org/abs/2612.12681)|**[link](https://github.com/BaichengDanny/latentshield)**|
 |**2026-12-08**|**Nullspan: Single-Pass Grounded Extraction, Calibrated Abstention, and Tree-Isolated 8K Typed Decisions with Zero Output Tokens**|Hemanth HM et.al.|[2612.12539](http://arxiv.org/abs/2612.12539)|null|
@@ -929,6 +936,8 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-09**|**Detecting Visual Prompt Injection in Vision Language Models with a Recall Guarantee**|Orkhan Javadli et.al.|[2612.19168](http://arxiv.org/abs/2612.19168)|null|
+|**2026-12-11**|**No Words Needed: Automated Semantic Prompt Injection via Text-Free Images**|Chih Yang et.al.|[2612.18611](http://arxiv.org/abs/2612.18611)|null|
 |**2026-12-08**|**Securing LLM-Based Resume Parsing Systems from Adversarial Document Threats**|Sai Yashwant et.al.|[2612.13226](http://arxiv.org/abs/2612.13226)|null|
 |**2026-11-24**|**AVERT: Anomalous Value Erasure with Response Testing against Visual Prompt Injection**|Newt Hue-Nam K. Nguyen et.al.|[2611.33532](http://arxiv.org/abs/2611.33532)|null|
 |**2026-11-19**|**SEOYUN: Refusal-Inducing Exam Documents for AI-Glasses Pipelines**|Dohyeon Kwon et.al.|[2611.26033](http://arxiv.org/abs/2611.26033)|null|
