@@ -1,4 +1,4 @@
-## Updated on 2026.12.15
+## Updated on 2026.12.16
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -15,6 +15,8 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-15**|**Defending Agents against Indirect Prompt Injection with an Adaptive Taxonomy**|Sanghyeok Park et.al.|[2612.23993](http://arxiv.org/abs/2612.23993)|**[link](https://github.com/hyeok1235/AdapTax)**|
+|**2026-12-14**|**Scalable Runtime Safety Enforcement for Tool-Using LLM Agents via Learned Safety Games**|Ruiyang Xu et.al.|[2612.23339](http://arxiv.org/abs/2612.23339)|null|
 |**2026-12-14**|**Be Careful What LLM Agents Automate in HPC Scientific Workflows**|Qinrun Dai et.al.|[2612.21307](http://arxiv.org/abs/2612.21307)|null|
 |**2026-12-12**|**AI Agent Governance with Formal Verification**|Jie-Jing Shao et.al.|[2612.19882](http://arxiv.org/abs/2612.19882)|**[link](https://github.com/EaCognitive/agentgate)**|
 |**2026-12-11**|**Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study**|Boyang Yi et.al.|[2612.19294](http://arxiv.org/abs/2612.19294)|null|
@@ -930,7 +932,7 @@
 |**2022-10-10**|**Knowledge Prompts: Injecting World Knowledge into Language Models through Soft Prompts**|Cicero Nogueira dos Santos et.al.|[2210.04726](http://arxiv.org/abs/2210.04726)|null|
 |**2022-07-15**|**Prompt Injection: Parameterization of Fixed Inputs**|Eunbi Choi et.al.|[2206.11349](http://arxiv.org/abs/2206.11349)|null|
 
-<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261216>back to top</a>)</p>
 
 ## MultiModal Prompt Injection
 
@@ -1038,5 +1040,5 @@
 |**2024-07-12**|**A Survey of Attacks on Large Vision-Language Models: Resources, Advances, and Future Trends**|Daizong Liu et.al.|[2407.07403](http://arxiv.org/abs/2407.07403)|null|
 |**2024-08-24**|**Safeguarding Vision-Language Models Against Patched Visual Prompt Injectors**|Jiachen Sun et.al.|[2405.10529](http://arxiv.org/abs/2405.10529)|null|
 
-<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261216>back to top</a>)</p>
 
