@@ -15,6 +15,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-16**|**Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents**|Aymen Fakhreddine et.al.|[2612.26947](http://arxiv.org/abs/2612.26947)|null|
 |**2026-12-16**|**Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents**|Yang Gao et.al.|[2612.26127](http://arxiv.org/abs/2612.26127)|**[link](https://github.com/Jaswanthch212/SIH26127)**|
 |**2026-12-15**|**SafeServe: Securing LLM Agents via Introspective Serving**|Yibo Zhao et.al.|[2612.25579](http://arxiv.org/abs/2612.25579)|null|
 |**2026-12-15**|**ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security**|Nathan Libman et.al.|[2612.25451](http://arxiv.org/abs/2612.25451)|null|
@@ -951,6 +952,7 @@
 |**2026-12-03**|**ErosionBench: Probing Alignment Decay in Enterprise Multi-Agent Systems**|Riya Bharathwaj et.al.|[2611.11266](http://arxiv.org/abs/2611.11266)|null|
 |**2026-11-07**|**CompositionEvidence: Controlling Geometric Evidence for Cinematic Composition Reasoning with Frozen Vision-Language Models**|Yichen He et.al.|[2611.10559](http://arxiv.org/abs/2611.10559)|null|
 |**2026-10-21**|**MPIDetector: Detecting Multi-modal Prompt Injection via LLM-based Reasoning**|Yiheng Li et.al.|[2610.30202](http://arxiv.org/abs/2610.30202)|null|
+|**2026-12-16**|**Indirect Prompt Injection in LLM-Assisted Digital Forensics: A Taxonomy of Anti-Forensic Evidence Manipulation**|Frank Breitinger et.al.|[2610.29747](http://arxiv.org/abs/2610.29747)|null|
 |**2026-10-16**|**MobileInject: Evaluating Reasoning-to-Action Security of MLLM-Based Mobile Agents under Cross-Modal Consistency Injection**|Songping Wang et.al.|[2610.23307](http://arxiv.org/abs/2610.23307)|null|
 |**2026-09-28**|**Render Before Reading: Visual Rendering as a Prompt Injection Defense**|Jie Zhang et.al.|[2609.36121](http://arxiv.org/abs/2609.36121)|null|
 |**2026-09-24**|**Through Human Eyes and Machine Eyes: Understanding View Mismatch in Video See-Through Extended Reality**|Yanming Xiu et.al.|[2609.29173](http://arxiv.org/abs/2609.29173)|null|
