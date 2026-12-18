@@ -15,11 +15,15 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-17**|**Negotiation-Based Attacks on Language Model Agents**|Abhimanyu Hans et.al.|[2612.29325](http://arxiv.org/abs/2612.29325)|null|
+|**2026-12-17**|**Instruction Competition: Behavior-Guided Attention Signals for Hierarchy-Aware Prompt-Injection Detection**|Wenxuan Li et.al.|[2612.29076](http://arxiv.org/abs/2612.29076)|null|
+|**2026-12-17**|**Two-Stage Hidden-State Safety Monitoring for Masked Diffusion Language Models**|Dat Nguyen et.al.|[2612.28745](http://arxiv.org/abs/2612.28745)|null|
+|**2026-12-17**|**Hercules' Rebuke: Mission-Scoped Runtime Monitoring for LLM Agents**|Zezhong Ren et.al.|[2612.28020](http://arxiv.org/abs/2612.28020)|null|
 |**2026-12-16**|**Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents**|Aymen Fakhreddine et.al.|[2612.26947](http://arxiv.org/abs/2612.26947)|null|
-|**2026-12-16**|**Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents**|Yang Gao et.al.|[2612.26127](http://arxiv.org/abs/2612.26127)|**[link](https://github.com/Jaswanthch212/SIH26127)**|
+|**2026-12-16**|**Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents**|Yang Gao et.al.|[2612.26127](http://arxiv.org/abs/2612.26127)|null|
 |**2026-12-15**|**SafeServe: Securing LLM Agents via Introspective Serving**|Yibo Zhao et.al.|[2612.25579](http://arxiv.org/abs/2612.25579)|null|
 |**2026-12-15**|**ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security**|Nathan Libman et.al.|[2612.25451](http://arxiv.org/abs/2612.25451)|null|
-|**2026-12-15**|**Defending Agents against Indirect Prompt Injection with an Adaptive Taxonomy**|Sanghyeok Park et.al.|[2612.23993](http://arxiv.org/abs/2612.23993)|**[link](https://github.com/hyeok1235/AdapTax)**|
+|**2026-12-15**|**Defending Agents against Indirect Prompt Injection with an Adaptive Taxonomy**|Sanghyeok Park et.al.|[2612.23993](http://arxiv.org/abs/2612.23993)|null|
 |**2026-12-14**|**Scalable Runtime Safety Enforcement for Tool-Using LLM Agents via Learned Safety Games**|Ruiyang Xu et.al.|[2612.23339](http://arxiv.org/abs/2612.23339)|null|
 |**2026-12-14**|**Be Careful What LLM Agents Automate in HPC Scientific Workflows**|Qinrun Dai et.al.|[2612.21307](http://arxiv.org/abs/2612.21307)|null|
 |**2026-12-12**|**AI Agent Governance with Formal Verification**|Jie-Jing Shao et.al.|[2612.19882](http://arxiv.org/abs/2612.19882)|null|
