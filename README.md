@@ -1,4 +1,4 @@
-## Updated on 2026.12.21
+## Updated on 2026.12.22
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -15,6 +15,9 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-19**|**PhantomMail: Misleading LLM Email Assistants with Hidden Text and Impostor Replies**|Mengxiao Wang et.al.|[2612.32569](http://arxiv.org/abs/2612.32569)|null|
+|**2026-12-19**|**Surrogate-Based Protection Against System Prompt Leakage in Third-Party LLM Services**|Haowen Pan et.al.|[2612.32338](http://arxiv.org/abs/2612.32338)|**[link](https://github.com/opanhw/surf-guard-code)**|
+|**2026-12-19**|**Prompt Injection That Survives Recovery in LLM Agents**|S M Asif Hossain et.al.|[2612.31782](http://arxiv.org/abs/2612.31782)|null|
 |**2026-12-17**|**Negotiation-Based Attacks on Language Model Agents**|Abhimanyu Hans et.al.|[2612.29325](http://arxiv.org/abs/2612.29325)|null|
 |**2026-12-17**|**Instruction Competition: Behavior-Guided Attention Signals for Hierarchy-Aware Prompt-Injection Detection**|Wenxuan Li et.al.|[2612.29076](http://arxiv.org/abs/2612.29076)|null|
 |**2026-12-17**|**Two-Stage Hidden-State Safety Monitoring for Masked Diffusion Language Models**|Dat Nguyen et.al.|[2612.28745](http://arxiv.org/abs/2612.28745)|null|
@@ -940,7 +943,7 @@
 |**2022-10-10**|**Knowledge Prompts: Injecting World Knowledge into Language Models through Soft Prompts**|Cicero Nogueira dos Santos et.al.|[2210.04726](http://arxiv.org/abs/2210.04726)|null|
 |**2022-07-15**|**Prompt Injection: Parameterization of Fixed Inputs**|Eunbi Choi et.al.|[2206.11349](http://arxiv.org/abs/2206.11349)|null|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261222>back to top</a>)</p>
 
 ## MultiModal Prompt Injection
 
@@ -1050,5 +1053,5 @@
 |**2024-07-12**|**A Survey of Attacks on Large Vision-Language Models: Resources, Advances, and Future Trends**|Daizong Liu et.al.|[2407.07403](http://arxiv.org/abs/2407.07403)|null|
 |**2024-08-24**|**Safeguarding Vision-Language Models Against Patched Visual Prompt Injectors**|Jiachen Sun et.al.|[2405.10529](http://arxiv.org/abs/2405.10529)|null|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261222>back to top</a>)</p>
 
