@@ -15,6 +15,10 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-28**|**Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models**|Travis Lelle et.al.|[2612.45073](http://arxiv.org/abs/2612.45073)|null|
+|**2026-12-28**|**Agentic AI in System-on-Chip Design and Verification: A Survey**|Muhammed Kawser Ahmed et.al.|[2612.44367](http://arxiv.org/abs/2612.44367)|null|
+|**2026-12-27**|**CalIF: Semantic Steering for Prompt Injection Security with Probabilistic Guarantees**|Zedian Shao et.al.|[2612.43636](http://arxiv.org/abs/2612.43636)|null|
+|**2026-12-27**|**Ignore Previous Scores: Measurement Error in Prompt-Injection and Jailbreak Evaluations of LLMs**|Mahyar Mahmoudi et.al.|[2612.43355](http://arxiv.org/abs/2612.43355)|null|
 |**2026-12-26**|**Who Guards the Guardrail? Stress-Testing Step-Level Agent Monitors against Prompt Injection**|Michael Eniolade et.al.|[2612.43005](http://arxiv.org/abs/2612.43005)|null|
 |**2026-12-26**|**SGuard: A Semantic Firewall for LLM Agents at the Network Gateway**|Cheng Li et.al.|[2612.42606](http://arxiv.org/abs/2612.42606)|null|
 |**2026-12-25**|**Atomic Bilateral Flow Contracts and Offline-Attenuatable Capabilities for Cross-Domain Agent Workflows**|Ting Liu et.al.|[2612.41825](http://arxiv.org/abs/2612.41825)|null|
