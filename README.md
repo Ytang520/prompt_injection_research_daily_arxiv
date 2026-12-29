@@ -1,4 +1,4 @@
-## Updated on 2026.12.28
+## Updated on 2026.12.29
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -15,8 +15,12 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-26**|**Who Guards the Guardrail? Stress-Testing Step-Level Agent Monitors against Prompt Injection**|Michael Eniolade et.al.|[2612.43005](http://arxiv.org/abs/2612.43005)|null|
+|**2026-12-26**|**SGuard: A Semantic Firewall for LLM Agents at the Network Gateway**|Cheng Li et.al.|[2612.42606](http://arxiv.org/abs/2612.42606)|null|
+|**2026-12-25**|**Atomic Bilateral Flow Contracts and Offline-Attenuatable Capabilities for Cross-Domain Agent Workflows**|Ting Liu et.al.|[2612.41825](http://arxiv.org/abs/2612.41825)|null|
+|**2026-12-24**|**Say More (or Less): Balancing Utility and Security in Dual LLM Prompt Injection Defenses**|Noah Pursell et.al.|[2612.41462](http://arxiv.org/abs/2612.41462)|null|
 |**2026-12-24**|**Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection**|Wei Ma et.al.|[2612.40396](http://arxiv.org/abs/2612.40396)|null|
-|**2026-12-24**|**Improving Attacks on Agents with Adversarial Decision Support**|Roman Belaire et.al.|[2612.40277](http://arxiv.org/abs/2612.40277)|**[link](https://github.com/Cashcoin123/Cashcoin123)**|
+|**2026-12-24**|**Improving Attacks on Agents with Adversarial Decision Support**|Roman Belaire et.al.|[2612.40277](http://arxiv.org/abs/2612.40277)|null|
 |**2026-12-23**|**Scout-and-Probe: Online Label-Free Monitor for Multi-Agent Systems**|Terry Feng et.al.|[2612.39801](http://arxiv.org/abs/2612.39801)|null|
 |**2026-12-23**|**IndicDetX: A Suite of Detection Benchmarks for Indian-Language Text Pipelines**|Sudalai Rajkumar et.al.|[2612.38423](http://arxiv.org/abs/2612.38423)|null|
 |**2026-12-22**|**Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems**|Marlena Flüh et.al.|[2612.37946](http://arxiv.org/abs/2612.37946)|null|
@@ -957,7 +961,7 @@
 |**2022-10-10**|**Knowledge Prompts: Injecting World Knowledge into Language Models through Soft Prompts**|Cicero Nogueira dos Santos et.al.|[2210.04726](http://arxiv.org/abs/2210.04726)|null|
 |**2022-07-15**|**Prompt Injection: Parameterization of Fixed Inputs**|Eunbi Choi et.al.|[2206.11349](http://arxiv.org/abs/2206.11349)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## MultiModal Prompt Injection
 
@@ -1070,5 +1074,5 @@
 |**2024-07-12**|**A Survey of Attacks on Large Vision-Language Models: Resources, Advances, and Future Trends**|Daizong Liu et.al.|[2407.07403](http://arxiv.org/abs/2407.07403)|null|
 |**2024-08-24**|**Safeguarding Vision-Language Models Against Patched Visual Prompt Injectors**|Jiachen Sun et.al.|[2405.10529](http://arxiv.org/abs/2405.10529)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
