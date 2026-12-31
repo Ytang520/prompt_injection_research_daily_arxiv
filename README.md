@@ -975,9 +975,9 @@
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
 |**2026-12-29**|**CanaryIPI: Turning Model Susceptibility into a Defense against Visual Indirect Prompt Injection**|Weikai Lu et.al.|[2612.46006](http://arxiv.org/abs/2612.46006)|null|
-|**2026-12-24**|**Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth**|Li Shi et.al.|[2612.40648](http://arxiv.org/abs/2612.40648)|**[link](https://github.com/LyLyTM/raielab)**|
+|**2026-12-24**|**Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth**|Li Shi et.al.|[2612.40648](http://arxiv.org/abs/2612.40648)|null|
 |**2026-12-24**|**TriageGuard: Evidence-Cited Memory Forensics and Cryptographic Malware Triage with an Injection-Resistant LLM Report**|Sagnik Basu et.al.|[2612.40402](http://arxiv.org/abs/2612.40402)|null|
-|**2026-12-21**|**Seeing the Past or Reading the Label? Claim-Level Measurement of Text Reliance and Error Propagation in VLM Descriptions of Historical Photographs**|Lin Du et.al.|[2612.33987](http://arxiv.org/abs/2612.33987)|**[link](https://github.com/lin-du/MERLION-Bench)**|
+|**2026-12-21**|**Seeing the Past or Reading the Label? Claim-Level Measurement of Text Reliance and Error Propagation in VLM Descriptions of Historical Photographs**|Lin Du et.al.|[2612.33987](http://arxiv.org/abs/2612.33987)|null|
 |**2026-12-17**|**When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving**|Fozle Rabbi Shafi et.al.|[2612.29683](http://arxiv.org/abs/2612.29683)|null|
 |**2026-12-09**|**Detecting Visual Prompt Injection in Vision Language Models with a Recall Guarantee**|Orkhan Javadli et.al.|[2612.19168](http://arxiv.org/abs/2612.19168)|null|
 |**2026-12-11**|**No Words Needed: Automated Semantic Prompt Injection via Text-Free Images**|Chih Yang et.al.|[2612.18611](http://arxiv.org/abs/2612.18611)|null|
